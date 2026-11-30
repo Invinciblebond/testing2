@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T19:39:03+00:00",
-  "burst_id": "cfa89900",
-  "burst_started_epoch": 1795981106,
+  "updated_at": "2026-11-30T19:39:03+00:00",
+  "burst_id": "929df8a8",
+  "burst_started_epoch": 1796067543,
   "burst_size": 6,
-  "commit_index": 6,
-  "burst_complete": true,
-  "nonce": "7f7e92e1ad57b548",
+  "commit_index": 1,
+  "burst_complete": false,
+  "nonce": "133cde40b8a9a1ca",
   "next_burst_epoch": 1796067543,
   "next_burst_at": "2026-11-30T19:39:03+00:00",
   "history": [
