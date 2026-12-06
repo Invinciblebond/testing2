@@ -1,20 +1,14 @@
 {
-  "updated_at": "2026-12-06T19:43:48+00:00",
+  "updated_at": "2026-12-06T19:43:54+00:00",
   "burst_id": "1c31627d",
   "burst_started_epoch": 1796586186,
   "burst_size": 8,
-  "commit_index": 7,
-  "burst_complete": false,
-  "nonce": "0c8df7026a239743",
-  "next_burst_epoch": 1796586186,
-  "next_burst_at": "2026-12-06T19:43:06+00:00",
+  "commit_index": 8,
+  "burst_complete": true,
+  "nonce": "266462ef34560577",
+  "next_burst_epoch": 1796672634,
+  "next_burst_at": "2026-12-07T19:43:54+00:00",
   "history": [
-    {
-      "burst_id": "39cf4208",
-      "started": "2026-11-06T19:21:34+00:00",
-      "finished": "2026-11-06T19:22:24+00:00",
-      "commits": 8
-    },
     {
       "burst_id": "98065170",
       "started": "2026-11-07T19:22:24+00:00",
@@ -188,6 +182,12 @@
       "started": "2026-12-05T19:42:23+00:00",
       "finished": "2026-12-05T19:43:06+00:00",
       "commits": 7
+    },
+    {
+      "burst_id": "1c31627d",
+      "started": "2026-12-06T19:43:06+00:00",
+      "finished": "2026-12-06T19:43:54+00:00",
+      "commits": 8
     }
   ]
 }
