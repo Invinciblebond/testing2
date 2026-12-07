@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06T19:43:54+00:00",
-  "burst_id": "1c31627d",
-  "burst_started_epoch": 1796586186,
-  "burst_size": 8,
-  "commit_index": 8,
-  "burst_complete": true,
-  "nonce": "266462ef34560577",
+  "updated_at": "2026-12-07T19:43:54+00:00",
+  "burst_id": "8346211e",
+  "burst_started_epoch": 1796672634,
+  "burst_size": 6,
+  "commit_index": 1,
+  "burst_complete": false,
+  "nonce": "2123b5e7e67f1566",
   "next_burst_epoch": 1796672634,
   "next_burst_at": "2026-12-07T19:43:54+00:00",
   "history": [
